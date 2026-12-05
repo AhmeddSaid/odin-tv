@@ -1,11 +1,11 @@
 {
-  "version": "0.3.22",
-  "notes": "ODIN TV release v0.3.22",
-  "pub_date": "2026-10-31T14:18:48Z",
+  "version": "0.3.23",
+  "notes": "ODIN TV release v0.3.23",
+  "pub_date": "2026-12-05T22:27:27Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRb1V3dGh4Wm1CQjhQaFhrVDlkMkliYnhwRXM3NzRCVjIwYngyQXlXOHRFdkNYUzF4T1lwdzZqeEl5SC91TWJZN3NoRnpwYVBuWGoxeGpneVIxWFRlQWdWaW9iQ2oxeHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNDU2MzIxCWZpbGU6T0RJTiBUVl8wLjMuMjJfeDY0LXNldHVwLmV4ZQphei93eEhybTdFaG9JZjFyQ0VvWm5kZTQyUFN0L2tXSytScTRTQWdvWjdlNkhTeFJyU2tKd0ZCQVNDWkVoZm5qTGVubXJIczdndm9LTW5vNjljOHJBQT09Cg==",
-      "url": "https://github.com/AhmeddSaid/odin-tv/releases/download/v0.3.22/ODIN.TV_0.3.22_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRb1V3dGh4Wm1CQjZzZGt0Vi82Z1B1UWZnN01IeWpKR2RTMEdBdktFQU5XZkxHeXBrUEtUVjRNZEcrQ2JQd1N4SmFpaGJzNWxpc2V1UnJEYVN6dnBIbU4vR1F3USsySEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTA5NjQwCWZpbGU6T0RJTiBUVl8wLjMuMjNfeDY0LXNldHVwLmV4ZQpSZFl4Sk8rd3Q1K1ZFRFpXVnpWWEs2V0RWQ0d5c0k2eGtoSWlqcVZpMnpubk1UaVhHNDVsRkJHclpBWTRPeFlZRDJLRDhpM2F1dTBDdmIyaWduY1dEQT09Cg==",
+      "url": "https://github.com/AhmeddSaid/odin-tv/releases/download/v0.3.23/ODIN.TV_0.3.23_x64-setup.exe"
     }
   }
 }
